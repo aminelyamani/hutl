@@ -1,74 +1,36 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080d18">
-  <meta name="description" content="HUTL: guías claras sobre conectividad móvil, Wi-Fi, redes, privacidad y herramientas digitales.">
-  <title>HUTL — Conecta con conocimiento</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="main.css">
-  <script src="app.js" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b14">
+<meta name="description" content="HUTL: laboratorio digital abierto. Diagnostica tu conexión, calcula subredes, aprende redes y protege tu privacidad.">
+<title>HUTL — Understand the connection.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="main.css"><script src="app.js" defer></script>
 </head>
 <body>
-  <div class="announcement"><span class="pulse"></span> CONOCIMIENTO ABIERTO · CONECTIVIDAD PARA TODOS</div>
-  <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="HUTL, inicio"><span class="brand-mark">H</span><span>HUTL<span class="brand-dot">.</span></span></a>
-    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
-    <nav class="nav" aria-label="Navegación principal">
-      <a href="#guias">Guías</a><a href="#explora">Explorar</a><a href="#sobre">Sobre HUTL</a>
-      <a class="nav-cta" href="#recursos">Ver recursos <span>↗</span></a>
-    </nav>
-  </header>
-
-  <main id="inicio">
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-line"></span> TU PUNTO DE PARTIDA DIGITAL</div>
-        <h1>Internet no debería ser un <span>misterio.</span></h1>
-        <p class="hero-text">Aprende cómo funciona la conectividad, configura tus dispositivos y navega con más control. Tecnología explicada sin rodeos.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#guias">Explorar guías <span>→</span></a><a class="text-link" href="#sobre">¿Qué es HUTL? <span>↗</span></a></div>
-        <div class="hero-proof"><div class="avatar-stack"><i>W</i><i>4G</i><i>Wi</i></div><span>Redes, dispositivos y conocimiento práctico</span></div>
-      </div>
-      <div class="hero-art" aria-label="Ilustración abstracta de una red conectada">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
-        <div class="core"><span>HUTL</span><small>CONNECTED</small></div>
-        <span class="node node-a">4G / 5G</span><span class="node node-b">WI-FI</span><span class="node node-c">VPN</span><span class="node node-d">DNS</span>
-        <div class="art-caption"><span class="live-dot"></span> EXPLORA · APRENDE · CONECTA</div>
-      </div>
-    </section>
-
-    <section class="ticker" aria-label="Temas"><div class="ticker-track"><span>REDES MÓVILES</span><b>✳</b><span>WI-FI</span><b>✳</b><span>PRIVACIDAD</span><b>✳</b><span>APN</span><b>✳</b><span>VPN</span><b>✳</b><span>DNS</span><b>✳</b><span>REDES MÓVILES</span><b>✳</b><span>WI-FI</span><b>✳</b><span>PRIVACIDAD</span></div></section>
-
-    <section class="section wrap" id="guias">
-      <div class="section-heading"><div><div class="eyebrow">EMPIEZA POR AQUÍ</div><h2>Conocimiento que <span>sí conecta.</span></h2></div><p>Guías prácticas para entender mejor tu conexión y sacar partido a tus dispositivos.</p></div>
-      <div class="feature-grid">
-        <a class="feature-card feature-dark" href="#explora"><div class="card-top"><span class="card-icon">⌁</span><span class="card-number">01 / REDES</span></div><div><h3>Conectividad móvil</h3><p>APN, cobertura, datos móviles y generaciones de red.</p></div><span class="card-arrow">↗</span></a>
-        <a class="feature-card feature-blue" href="#explora"><div class="card-top"><span class="card-icon">⌘</span><span class="card-number">02 / WI-FI</span></div><div><h3>Redes Wi-Fi</h3><p>Configuración, seguridad, canales y diagnóstico.</p></div><span class="card-arrow">↗</span></a>
-        <a class="feature-card feature-light" href="#explora"><div class="card-top"><span class="card-icon">◈</span><span class="card-number">03 / PRIVACIDAD</span></div><div><h3>Privacidad digital</h3><p>VPN, DNS seguro y hábitos para navegar mejor.</p></div><span class="card-arrow">↗</span></a>
-      </div>
-    </section>
-
-    <section class="explore-section" id="explora"><div class="wrap">
-      <div class="section-heading"><div><div class="eyebrow">BIBLIOTECA HUTL</div><h2>Explora. Aprende. <span>Aplica.</span></h2></div><p>Busca un tema o filtra por categoría para encontrar lo que necesitas.</p></div>
-      <div class="search-row"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar APN, VPN, Wi-Fi..." aria-label="Buscar guías"></label><div class="filters" role="group" aria-label="Filtrar guías"><button class="filter active" data-filter="todos">Todo</button><button class="filter" data-filter="movil">Móvil</button><button class="filter" data-filter="wifi">Wi-Fi</button><button class="filter" data-filter="privacidad">Privacidad</button></div></div>
-      <div class="guide-grid" id="guideGrid">
-        <article class="guide-card" data-category="movil"><div class="guide-visual visual-mobile"><span>4G</span><i>◌</i></div><div class="guide-meta"><span>MÓVIL</span><span>6 MIN</span></div><h3>Qué es un APN y cómo configurarlo</h3><p>Entiende para qué sirve el nombre del punto de acceso y dónde encontrar los ajustes oficiales de tu operador.</p><a href="#recursos">Leer guía <span>→</span></a></article>
-        <article class="guide-card" data-category="wifi"><div class="guide-visual visual-wifi"><span class="wifi-symbol">⌁</span><i>WI-FI</i></div><div class="guide-meta"><span>WI-FI</span><span>8 MIN</span></div><h3>Mejora tu red Wi-Fi en casa</h3><p>Ubicación del router, bandas de frecuencia, canales y consejos para evitar interferencias.</p><a href="#recursos">Leer guía <span>→</span></a></article>
-        <article class="guide-card" data-category="privacidad"><div class="guide-visual visual-vpn"><span>VPN</span><i>◈</i></div><div class="guide-meta"><span>PRIVACIDAD</span><span>7 MIN</span></div><h3>VPN: qué hace y qué no hace</h3><p>Conoce sus ventajas, límites y cómo elegir un servicio fiable sin caer en falsas promesas.</p><a href="#recursos">Leer guía <span>→</span></a></article>
-        <article class="guide-card" data-category="movil"><div class="guide-visual visual-signal"><span>5G</span><i>↗</i></div><div class="guide-meta"><span>MÓVIL</span><span>5 MIN</span></div><h3>Por qué cambia la cobertura</h3><p>Señal, bandas, obstáculos y congestión: factores que influyen en la calidad de tu conexión.</p><a href="#recursos">Leer guía <span>→</span></a></article>
-        <article class="guide-card" data-category="privacidad"><div class="guide-visual visual-dns"><span>DNS</span><i>◎</i></div><div class="guide-meta"><span>PRIVACIDAD</span><span>6 MIN</span></div><h3>DNS privado explicado fácil</h3><p>Qué ocurre cuando escribes una dirección web y cómo configurar DNS cifrado.</p><a href="#recursos">Leer guía <span>→</span></a></article>
-        <article class="guide-card" data-category="wifi"><div class="guide-visual visual-security"><span>SAFE</span><i>⌑</i></div><div class="guide-meta"><span>WI-FI</span><span>9 MIN</span></div><h3>Protege tu red inalámbrica</h3><p>WPA2, WPA3, contraseñas robustas y dispositivos que no reconoces.</p><a href="#recursos">Leer guía <span>→</span></a></article>
-      </div>
-      <p class="no-results" id="noResults" hidden>No hay guías que coincidan. Prueba con otra búsqueda.</p>
-    </div></section>
-
-    <section class="callout wrap" id="recursos"><div class="callout-symbol">↗</div><div><div class="eyebrow">UNA IDEA IMPORTANTE</div><h2>Conectarse mejor empieza por <span>entender cómo funciona.</span></h2><p>No existen configuraciones mágicas que proporcionen Internet gratis en cualquier operador. HUTL apuesta por métodos legales, información verificable y aprendizaje práctico.</p></div><a class="button button-primary" href="#guias">Aprender ahora →</a></section>
-
-    <section class="about-section" id="sobre"><div class="wrap about-inner"><div><div class="eyebrow">NUESTRO PROPÓSITO</div><h2>La tecnología es mejor cuando <span>se comparte.</span></h2></div><div class="about-copy"><p>HUTL nació como un pequeño proyecto para compartir información sobre Internet y aprender desarrollo web. Hoy esa idea evoluciona: un espacio accesible para descubrir, comprender y experimentar con las tecnologías que nos conectan.</p><p>Sin humo, sin promesas imposibles. Solo conocimiento útil.</p><a class="text-link" href="#guias">Descubre las guías <span>↗</span></a></div></div></section>
-  </main>
-  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-mark">H</span><span>HUTL<span class="brand-dot">.</span></span></a><span>Conecta con conocimiento.</span><span>© <span id="year"></span> HUTL · Hecho para aprender.</span></div></footer>
-</body>
-</html>
+<div class="topline"><span class="pulse"></span> HUTL / OPEN KNOWLEDGE PROJECT <span class="top-right">BUILD 03.0 · WEB LAB</span></div>
+<header class="header"><a class="logo" href="#home"><span class="logo-icon">H</span>HUTL<span class="dot">_</span></a><button class="menu" aria-label="Abrir menú" aria-expanded="false">☰</button><nav id="nav"><a href="#lab">LAB</a><a href="#learn">ACADEMY</a><a href="#manifesto">MANIFIESTO</a><a class="nav-button" href="#lab">Abrir laboratorio ↗</a></nav></header>
+<main id="home">
+<section class="hero wrap">
+<div class="hero-content"><div class="kicker"><span>01</span> / THE INTERNET, DECODED</div><h1>Understand<br>the <em>connection.</em></h1><p class="lead">La tecnología que nos conecta no debería ser una caja negra. Investiga, diagnostica y aprende con herramientas abiertas y conocimiento útil.</p><div class="actions"><a class="btn primary" href="#lab">Entrar al HUTL Lab <span>↗</span></a><a class="plain-link" href="#learn">Explorar conocimiento ↓</a></div><div class="hero-meta"><span><b>03.0</b> / NUEVA GENERACIÓN</span><span>NO HYPE. JUST TECH.</span></div></div>
+<div class="visual"><div class="visual-grid"></div><div class="radar"><div class="radar-ring r1"></div><div class="radar-ring r2"></div><div class="radar-ring r3"></div><div class="radar-sweep"></div><span class="radar-center">H</span><i class="point p1"></i><i class="point p2"></i><i class="point p3"></i></div><div class="float-tag tag-a">NETWORK / ONLINE</div><div class="float-tag tag-b">SIGNAL DETECTED</div><div class="float-tag tag-c">LATENCY ≠ SPEED</div><div class="visual-bottom"><span>FIG 001 — CONNECTIVITY MAP</span><span>34° / 00° / 24°</span></div></div>
+</section>
+<div class="ticker"><div>CONNECTIVITY <b>✳</b> NETWORKS <b>✳</b> PRIVACY <b>✳</b> OPEN SOURCE <b>✳</b> CONNECTIVITY <b>✳</b> NETWORKS <b>✳</b> PRIVACY <b>✳</b></div></div>
+<section class="lab-section" id="lab"><div class="wrap"><div class="section-head"><div><div class="kicker"><span>02</span> / INTERACTIVE TOOLS</div><h2>HUTL <em>Lab.</em></h2></div><p>No instalas nada. No necesitas registrarte. Herramientas útiles que se ejecutan directamente en tu navegador.</p></div>
+<div class="tools-grid">
+<article class="tool-card wide"><div class="tool-head"><span class="tool-index">TOOL_001</span><span class="status"><i></i> LOCAL DIAGNOSTICS</span></div><h3>Connection inspector</h3><p>Consulta el estado de tu conexión y las métricas que el navegador expone. No es un test de velocidad.</p><div class="metrics" id="metrics"><div><small>ESTADO</small><strong id="net-status">—</strong></div><div><small>TIPO EFECTIVO</small><strong id="net-type">—</strong></div><div><small>RTT ESTIMADO</small><strong id="net-rtt">—</strong></div><div><small>DOWNLINK EST.</small><strong id="net-down">—</strong></div></div><div class="tool-foot"><span id="net-note">Los datos dependen del soporte del navegador.</span><button class="tool-button" id="refresh-network">Actualizar datos ↻</button></div></article>
+<article class="tool-card"><div class="tool-head"><span class="tool-index">TOOL_002</span><span class="status">IP / SUBNET</span></div><h3>IPv4 subnet calculator</h3><p>Calcula red, broadcast, rango de hosts y máscara a partir de una IPv4 y su prefijo CIDR.</p><div class="field-row"><label>Dirección IPv4<input id="ip-input" value="192.168.1.10" inputmode="decimal" autocomplete="off"></label><label>Prefijo CIDR<input id="cidr-input" value="24" type="number" min="0" max="32"></label></div><button class="tool-button full" id="calc-subnet">Calcular subred →</button><div class="result-grid" id="subnet-result" aria-live="polite"><span>RED<strong>—</strong></span><span>BROADCAST<strong>—</strong></span><span>MÁSCARA<strong>—</strong></span><span>HOSTS ÚTILES<strong>—</strong></span></div><p class="error" id="subnet-error" role="alert"></p></article>
+<article class="tool-card"><div class="tool-head"><span class="tool-index">TOOL_003</span><span class="status">PRIVACY / LOCAL</span></div><h3>Password forge</h3><p>Genera una contraseña aleatoria localmente con la API criptográfica del navegador. No se envía a ningún servidor.</p><div class="password-options"><label>Longitud <output id="length-value">20</output><input id="length" type="range" min="12" max="64" value="20"></label><label class="check"><input id="symbols" type="checkbox" checked> Incluir símbolos</label></div><div class="password-output"><code id="password-output">Pulsa generar</code><button id="copy-password" aria-label="Copiar contraseña" title="Copiar">▢</button></div><button class="tool-button full" id="generate-password">Generar contraseña ↻</button><p class="micro" id="copy-status" aria-live="polite">Usa un gestor de contraseñas para guardarla.</p></article>
+</div><div class="lab-note"><span>ⓘ</span><p><b>Privacidad primero.</b> El inspector usa información disponible en tu navegador; el cálculo IPv4 y el generador funcionan localmente. HUTL no almacena tus resultados ni contraseñas.</p></div></div></section>
+<section class="academy wrap" id="learn"><div class="section-head"><div><div class="kicker"><span>03</span> / KNOWLEDGE BASE</div><h2>Learn the <em>system.</em></h2></div><p>De los fundamentos a la práctica. Una biblioteca técnica construida para entender, no para memorizar.</p></div><div class="learn-grid">
+<a class="learn-card" href="#learn"><span class="learn-no">01 — NETWORKS</span><div class="learn-art art-net"><span>OSI</span><i>↗</i></div><h3>Cómo viajan los datos por Internet</h3><p>TCP/IP, DNS, routing, latencia y los protocolos que hacen posible la red.</p><span class="read">PRÓXIMAMENTE ↗</span></a>
+<a class="learn-card" href="#learn"><span class="learn-no">02 — MOBILE</span><div class="learn-art art-mobile"><span>5G</span><i>⌁</i></div><h3>Redes móviles sin misterio</h3><p>APN, bandas, LTE, 5G NSA/SA, señal y parámetros de conexión.</p><span class="read">PRÓXIMAMENTE ↗</span></a>
+<a class="learn-card" href="#learn"><span class="learn-no">03 — SECURITY</span><div class="learn-art art-sec"><span>0x</span><i>◈</i></div><h3>Privacidad y seguridad digital</h3><p>DNS cifrado, VPN, autenticación y defensa de tus dispositivos.</p><span class="read">PRÓXIMAMENTE ↗</span></a>
+</div></section>
+<section class="manifesto" id="manifesto"><div class="wrap manifesto-inner"><div class="kicker"><span>04</span> / WHY HUTL EXISTS</div><h2>Less noise.<br><em>More understanding.</em></h2><div class="manifesto-bottom"><p>HUTL empezó como un proyecto personal para compartir información sobre conectividad. Su siguiente paso es convertirse en un laboratorio abierto donde cualquiera pueda aprender cómo funciona la tecnología que usa cada día.</p><div class="principles"><span>01 / INFORMACIÓN VERIFICABLE</span><span>02 / HERRAMIENTAS TRANSPARENTES</span><span>03 / APRENDIZAJE ABIERTO</span></div></div></div></section>
+<section class="disclaimer wrap"><span class="disclaimer-mark">!</span><p><b>Una plataforma honesta.</b> HUTL no promete Internet gratis, hackeos milagrosos ni resultados imposibles. Compartimos métodos legítimos, herramientas educativas y explicaciones técnicas que puedes verificar.</p></section>
+</main>
+<footer><div class="wrap footer-inner"><a class="logo" href="#home"><span class="logo-icon">H</span>HUTL<span class="dot">_</span></a><span>UNDERSTAND THE CONNECTION.</span><span>© <span id="year"></span> HUTL / OPEN KNOWLEDGE</span></div></footer>
+</body></html>
